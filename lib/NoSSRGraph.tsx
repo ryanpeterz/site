@@ -1,4 +1,4 @@
-import Graph_ from "react-graph-vis";
+import Graph_ from 'react-graph-vis'
 
 export interface Props {
   graph: any
@@ -9,8 +9,8 @@ export interface Props {
 
 export class Graph extends Graph_ {
   constructor(props: Props) {
-    super(props);
+    super(props)
   }
 }
 
-export default Graph;
+export default Graph
