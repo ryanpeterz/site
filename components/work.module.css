@@ -6,16 +6,18 @@
   padding-left: 10px;
   padding-right: 10px;
   margin: 4px;
-  box-shadow: 2px 3px 3px #222,
-              1px 2px 3px #bbb,
-              -1px -1px 1px #bbb;
-  transition: box-shadow .15s ease-in-out;
+  box-shadow:
+    2px 3px 3px #222,
+    1px 2px 3px #bbb,
+    -1px -1px 1px #bbb;
+  transition: box-shadow 0.15s ease-in-out;
 }
 
 .card:hover {
-  box-shadow: 2px 3px 3px #222,
-              3px 4px 10px orange,
-              -2px -3px 10px orange;
+  box-shadow:
+    2px 3px 3px #222,
+    3px 4px 10px orange,
+    -2px -3px 10px orange;
 }
 
 .cardTitleLine {
@@ -29,11 +31,11 @@
   font-size: 14pt;
   color: orange;
   text-align: center;
-  transition: color .25s ease-in-out;
+  transition: color 0.25s ease-in-out;
 }
 
 .cardTitleText:hover {
-  color: #ffcc88
+  color: #ffcc88;
 }
 
 .cardSubtitle {
