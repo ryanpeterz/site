@@ -35,6 +35,41 @@ a:hover {
   text-decoration: underline;
 }
 
+.heroSpacer {
+  width: 100%;
+  height: 50vh;
+}
+
+.heroBanner {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 48px;
+  line-height: 48px;
+  text-align: center;
+  margin-top: calc(50vh - 24px);
+  background: rgb(var(--background-start-rgb));
+  /* text is invisible for 2s after load, then fades in over 2s */
+  animation: heroFadeIn 2s ease 2s both;
+}
+
+@keyframes heroFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.siteContent {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+}
+
 .experience {
   margin: 20px;
   display: grid;
