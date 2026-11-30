@@ -26,6 +26,15 @@ body {
     rgb(var(--background-start-rgb));
 }
 
+a {
+  /* 60% white on black composites to #999; midpoint of #fff and #999 is #ccc */
+  color: #ccc;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
 .experience {
   margin: 20px;
   display: grid;
