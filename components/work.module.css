@@ -1,62 +1,44 @@
 .card {
-  border-radius: 8px;
-  color: #aaa;
-  background-color: #333;
-  padding: 5px;
-  padding-left: 10px;
-  padding-right: 10px;
+  padding: 5px 10px;
   margin: 4px;
-  box-shadow:
-    2px 3px 3px #222,
-    1px 2px 3px #bbb,
-    -1px -1px 1px #bbb;
-  transition: box-shadow 0.15s ease-in-out;
-}
-
-.card:hover {
-  box-shadow:
-    2px 3px 3px #222,
-    3px 4px 10px orange,
-    -2px -3px 10px orange;
 }
 
 .cardTitleLine {
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: center;
 }
 
 .cardTitleText {
-  font-size: 14pt;
-  color: orange;
-  text-align: center;
-  transition: color 0.25s ease-in-out;
+  font-size: 12pt;
+  color: #e6e6e6;
 }
 
-.cardTitleText:hover {
-  color: #ffcc88;
+.atSign {
+  margin: 4px;
+  background: linear-gradient(
+    135deg,
+    #dcdcdc 0%,
+    #ffffff 50%,
+    #dcdcdc 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
 }
 
 .cardSubtitle {
-  font-size: 12pt;
+  font-size: 10pt;
   color: #aaa;
-  text-align: center;
 }
 
 .cardBody {
-  font-size: 12pt;
+  font-size: 10pt;
   color: #aaa;
 }
 
 .detail {
   font-size: 1pt;
   color: #aaa0;
-}
-
-.hashTagContainer {
-  display: flex;
-  flex-wrap: wrap;
-  text-align: center;
-  justify-content: center;
 }
